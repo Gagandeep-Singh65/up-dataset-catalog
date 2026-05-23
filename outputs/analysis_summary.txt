@@ -1,0 +1,7 @@
+The largest publishing organization is 'Ministry of Health and Family Welfare|Department of Health and Family Welfare' with 1486 records (50.0% of the dataset).
+The most common file format is text/csv with 2631 records (88.5%), suggesting the registry should be designed around a CSV-heavy workflow.
+Dataset activity peaked in 2021 with 1356 records updated that year; the most recent update visible in the data is 2025.
+Tags are sparse: only 7.5% of records have non-empty tags, pointing to inconsistent metadata practices across publishers.
+99.6% of records have descriptions shorter than 20 words - description quality should be a priority in the registry design.
+The average number of downloadable resources per record is 1.00.
+Among sectors with enough records for comparison, 'Animal Husbandry' has the highest share of thin descriptions (100.0%).
